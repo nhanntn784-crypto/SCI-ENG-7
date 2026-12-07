@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="640" height="360" rx="18" fill="url(#bg)"/>
+  <g opacity="0.14" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="90" x2="640" y2="90"/><line x1="0" y1="180" x2="640" y2="180"/><line x1="0" y1="270" x2="640" y2="270"/>
+    <line x1="160" y1="0" x2="160" y2="360"/><line x1="320" y1="0" x2="320" y2="360"/><line x1="480" y1="0" x2="480" y2="360"/>
+  </g>
+  
+  <ellipse cx="320" cy="175" rx="200" ry="120" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="8 5"/>
+  <ellipse cx="320" cy="175" rx="150" ry="82" fill="none" stroke="#38bdf8" stroke-width="3"/>
+  <rect x="210" y="145" width="110" height="60" rx="6" fill="#ef4444"/><text x="265" y="185" text-anchor="middle" fill="#fff" font-size="28" font-weight="900">N</text>
+  <rect x="320" y="145" width="110" height="60" rx="6" fill="#2563eb"/><text x="375" y="185" text-anchor="middle" fill="#fff" font-size="28" font-weight="900">S</text>
+  <text x="320" y="84" text-anchor="middle" fill="#facc15" font-size="20" font-weight="900">N ────────► S</text>
+  <text x="320" y="330" text-anchor="middle" fill="#e2e8f0" font-size="16" font-weight="700">Magnetic Field Lines: Out of North (N), Into South (S)</text>
+
+</svg>

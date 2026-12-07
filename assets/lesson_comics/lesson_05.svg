@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#164e63"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="640" height="360" rx="18" fill="url(#bg)"/>
+  <g opacity="0.14" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="90" x2="640" y2="90"/><line x1="0" y1="180" x2="640" y2="180"/><line x1="0" y1="270" x2="640" y2="270"/>
+    <line x1="160" y1="0" x2="160" y2="360"/><line x1="320" y1="0" x2="320" y2="360"/><line x1="480" y1="0" x2="480" y2="360"/>
+  </g>
+  
+  <g transform="translate(150,175)">
+    <line x1="-26" y1="0" x2="26" y2="0" stroke="#38bdf8" stroke-width="8"/>
+    <circle cx="-40" cy="0" r="34" fill="#0ea5e9"/><text x="-40" y="7" text-anchor="middle" fill="#fff" font-size="22" font-weight="900">O</text>
+    <circle cx="40" cy="0" r="34" fill="#0ea5e9"/><text x="40" y="7" text-anchor="middle" fill="#fff" font-size="22" font-weight="900">O</text>
+    <text x="0" y="74" text-anchor="middle" fill="#7dd3fc" font-size="17" font-weight="800">Simple Substance (O₂)</text>
+  </g>
+  <g transform="translate(465,175)">
+    <line x1="0" y1="-15" x2="-55" y2="30" stroke="#facc15" stroke-width="7"/>
+    <line x1="0" y1="-15" x2="55" y2="30" stroke="#facc15" stroke-width="7"/>
+    <circle cx="0" cy="-20" r="38" fill="#ef4444"/><text x="0" y="-12" text-anchor="middle" fill="#fff" font-size="24" font-weight="900">O</text>
+    <circle cx="-62" cy="36" r="24" fill="#e2e8f0"/><text x="-62" y="43" text-anchor="middle" fill="#0f172a" font-size="18" font-weight="900">H</text>
+    <circle cx="62" cy="36" r="24" fill="#e2e8f0"/><text x="62" y="43" text-anchor="middle" fill="#0f172a" font-size="18" font-weight="900">H</text>
+    <text x="0" y="92" text-anchor="middle" fill="#fde047" font-size="17" font-weight="800">Compound (H₂O • 18 amu)</text>
+  </g>
+
+</svg>

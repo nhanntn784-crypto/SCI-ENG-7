@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="640" height="360" rx="18" fill="url(#bg)"/>
+  <g opacity="0.14" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="90" x2="640" y2="90"/><line x1="0" y1="180" x2="640" y2="180"/><line x1="0" y1="270" x2="640" y2="270"/>
+    <line x1="160" y1="0" x2="160" y2="360"/><line x1="320" y1="0" x2="320" y2="360"/><line x1="480" y1="0" x2="480" y2="360"/>
+  </g>
+  
+  <rect x="200" y="42" width="240" height="256" rx="18" fill="#0f172a" stroke="#10b981" stroke-width="4" filter="url(#glow)"/>
+  <text x="224" y="84" fill="#38bdf8" font-size="28" font-weight="900" font-family="sans-serif">8</text>
+  <text x="416" y="84" text-anchor="end" fill="#fbbf24" font-size="22" font-weight="700" font-family="sans-serif">16 amu</text>
+  <text x="320" y="196" text-anchor="middle" fill="#ffffff" font-size="112" font-weight="900" font-family="sans-serif">O</text>
+  <text x="320" y="256" text-anchor="middle" fill="#4ade80" font-size="28" font-weight="800" font-family="sans-serif">Oxygen</text>
+  <text x="320" y="334" text-anchor="middle" fill="#cbd5e1" font-size="16" font-weight="700" font-family="sans-serif">Atomic Number = Protons (Z) • Symbol • Atomic Mass</text>
+
+</svg>
